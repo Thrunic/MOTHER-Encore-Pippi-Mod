@@ -22,5 +22,10 @@
   talker: null
   text: DIALOGUE_PODUNK_NON-PERSON_TEXT_PIPPI_S_HOUSE_PANCAKES_2
   soundeffect: Much Better.wav
+  heal: all
+  cure:
+    character: all
+    status: all
+  restorepp: all
   wait: 2.5
   autoadvance: true
